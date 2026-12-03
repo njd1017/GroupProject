@@ -27,4 +27,12 @@ public class Elephant {
 		this.eyes = eyes;
 	}
 	
+	private int weight;
+	
+	private int getWeight() {
+		return weight; }
+	
+	private void setWeight() {
+		this.weight = weight; }
+	
 }
