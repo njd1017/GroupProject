@@ -29,10 +29,10 @@ public class Elephant {
 	
 	private int weight;
 	
-	private int getWeight() {
+	public int getWeight(int weight) {
 		return weight; }
 	
-	private void setWeight() {
+	public void setWeight() {
 		this.weight = weight; }
 	
 }
